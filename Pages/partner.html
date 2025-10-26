@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+	<head>
+		<meta charset="utf-8" />
+		<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+		<title>مؤسسة ريف للتنمية - إدارة الشركاء</title>
+		<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+		<link href="https://fonts.googleapis.com" rel="preconnect" />
+		<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;700&amp;display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+			rel="stylesheet"
+		/>
+		<style>
+			body {
+				font-family: "Noto Kufi Arabic", sans-serif;
+			}
+		</style>
+		<script>
+			tailwind.config = {
+				theme: {
+					extend: {
+						colors: {
+							primary: "#669D00",
+							secondary: "#625A07",
+							"background-light": "#F7F7F7",
+							"text-light": "#212529",
+						},
+						fontFamily: {
+							display: ["Noto Kufi Arabic", "sans-serif"],
+						},
+						borderRadius: {
+							DEFAULT: "0.5rem",
+							lg: "0.75rem",
+							xl: "1rem",
+							full: "9999px",
+						},
+					},
+				},
+			};
+		</script>
+	</head>
+	<body class="bg-background-light text-text-light font-display">
+		<div class="flex h-screen">
+			<aside
+				class="flex-shrink-0 w-64 bg-card border-l border-border flex flex-col"
+			>
+				<div class="flex items-center gap-3 p-4 border-b border-border-color">
+					<div
+						class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+						data-alt="Organization Logo"
+						style="
+							background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD1TXt5I2EKzgM2MEh7MtnwvnkfHYJ3ljARFFHQble2zKAvw1w0ED3H9Mf6QDi4TPDzMcoVfEgdwAhQQ_9Ej1IbNTP3K9RKTsMZbiGcrk1xvXSnhNPn2Higbqj9pPXy3IQTGGKPw00xIt0Jslvw8ikNUn5SGrBwN0TZIhSjv2CacIci6IzsDQDrLzpo1lZXLY07ahgwVD-olYeMJnpjR-c7SX1rziHocU6h00vW_M67zjmI6rIdCBcgAZ6UNonjIeg80mD7jtE86cfZ');
+						"
+					></div>
+					<h1 class="text-secondary text-lg font-bold">مؤسسة ريف</h1>
+				</div>
+				<nav class="flex-1 px-4 py-6 space-y-2">
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg bg-primary/10 text-primary font-bold"
+						href="../index.html"
+					>
+						<span class="material-symbols-outlined">dashboard</span>
+						<span>لوحة التحكم</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./users.html"
+					>
+						<span class="material-symbols-outlined">group</span>
+						<span>المستخدمون</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./projects.html"
+					>
+						<span class="material-symbols-outlined">assignment</span>
+						<span>المشاريع</span>
+					</a>
+					<!-- <a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">apps</span>
+						<span>البرامج</span>
+					</a> -->
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./events.html"
+					>
+						<span class="material-symbols-outlined">event</span>
+						<span>البرامج والفعاليات</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./news.html"
+					>
+						<span class="material-symbols-outlined">feed</span>
+						<span>الأخبار</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./success.html"
+					>
+						<span class="material-symbols-outlined">emoji_events</span>
+						<span>قصص النجاح</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./media.html"
+					>
+						<span class="material-symbols-outlined">perm_media</span>
+						<span>الوسائط</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">handshake</span>
+						<span>الشركاء</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">summarize</span>
+						<span>التقارير</span>
+					</a>
+				</nav>
+				<div class="px-4 py-4 border-t border-border">
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./setting.html"
+					>
+						<span class="material-symbols-outlined">settings</span>
+						<span>الإعدادات</span>
+					</a>
+				</div>
+			</aside>
+			<div class="flex-1 flex flex-col overflow-hidden">
+				<header class="bg-white shadow-sm px-6 py-3">
+					<div class="flex items-center justify-between">
+						<div class="flex items-center gap-4">
+							<div class="relative w-64">
+								<span
+									class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-gray-400"
+									>search</span
+								>
+								<input
+									class="form-input w-full rounded-full pl-4 pr-10 py-2 border-gray-300 bg-gray-50 focus:ring-primary/50 focus:border-primary/50"
+									placeholder="ابحث..."
+									type="text"
+								/>
+							</div>
+						</div>
+						<div class="flex items-center gap-6">
+							<button class="text-gray-500 hover:text-secondary">
+								<span class="material-symbols-outlined">language</span>
+							</button>
+							<button class="text-gray-500 hover:text-secondary">
+								<span class="material-symbols-outlined">light_mode</span>
+							</button>
+							<div class="relative">
+								<button class="text-gray-500 hover:text-secondary">
+									<span class="material-symbols-outlined">notifications</span>
+									<span
+										class="absolute -top-1 -right-1 h-4 w-4 bg-red-500 text-white text-xs rounded-full flex items-center justify-center"
+										>3</span
+									>
+								</button>
+							</div>
+							<div class="flex items-center gap-3">
+								<div
+									class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+									data-alt="User profile picture"
+									style="
+										background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBdoHVYkjBu6yrihCOn-f5t6mCxKmGUQAhv9oi3srIFRK19XxMvxdALnpNp_2woymn5oRcV3wGFhImj_XY9nsbelBatcDO8_Ey-9BGnkCFrXu6IydeVwzFR_oWs3Oghm8icB9UetaYzWTiBIxGLSxqu0vGXEYKptv1oHixlIGoQ9AaH3H_qyLFBHuWKKRWjM-uc0VMwVfhKbD-Xryz8y4hQfJ-qn02O-78DVgA2N5vCLjJeXXD0weAhs39TOsVCg55Q-k0ZBAvWAg68');
+									"
+								></div>
+								<div class="text-right">
+									<p class="font-semibold text-sm text-secondary">
+										أحمد الغامدي
+									</p>
+									<p class="text-xs text-gray-500">مدير</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</header>
+				<main
+					class="flex-1 overflow-x-hidden overflow-y-auto bg-background-light p-8"
+				>
+					<div class="flex justify-between items-center mb-8">
+						<h1 class="text-3xl font-bold text-secondary">إدارة الشركاء</h1>
+						<button
+							class="flex items-center gap-2 bg-primary text-white px-5 py-2.5 rounded-lg shadow-md hover:bg-primary/90 transition-colors"
+						>
+							<span class="material-symbols-outlined">add</span>
+							<span>إضافة شريك جديد</span>
+						</button>
+					</div>
+					<div class="bg-white rounded-xl shadow-lg overflow-hidden">
+						<table class="w-full text-right">
+							<thead class="bg-gray-50">
+								<tr>
+									<th class="px-6 py-4 text-sm font-semibold text-secondary">
+										الاسم
+									</th>
+									<th class="px-6 py-4 text-sm font-semibold text-secondary">
+										الشعار
+									</th>
+									<th class="px-6 py-4 text-sm font-semibold text-secondary">
+										رابط الموقع
+									</th>
+									<th class="px-6 py-4 text-sm font-semibold text-secondary">
+										إجراءات
+									</th>
+								</tr>
+							</thead>
+							<tbody class="divide-y divide-gray-200">
+								<tr>
+									<td class="px-6 py-4 whitespace-nowrap text-gray-800">
+										الجمعية الخيرية الأولى
+									</td>
+									<td class="px-6 py-4">
+										<div
+											class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+											data-alt="Partner 1 logo"
+											style="
+												background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD6cDPOiiZQqiJLJFIVAI8xolMwvIBcwCqrvZ4MyOdzNaGpID8Kk2B0LjgaULq5yrpswgzRmC77v6SXQ4UPanA4-PSW8I1Upv8usOl8CpLtrM2BiwpoZ5vaw0CRPwQ2L3XmW44NB4C-1p0MaDaC1ToXUza239jELbLg39EzYw6S8XvHIZ3G-2uIou0xc1tJ3WtFGkrEJ9wb77_Se2ED__rHWz-Ie9epXfgh-jXLYC4ieuBb-ThJXu0O-Czv-MnMKj9w08ysOA1sP8Jq');
+											"
+										></div>
+									</td>
+									<td
+										class="px-6 py-4 whitespace-nowrap text-primary hover:underline"
+									>
+										<a href="#">www.partner1.com</a>
+									</td>
+									<td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+										<button class="text-secondary hover:text-secondary/80 mr-4">
+											<span class="material-symbols-outlined">edit</span>
+										</button>
+										<button class="text-red-500 hover:text-red-700">
+											<span class="material-symbols-outlined">delete</span>
+										</button>
+									</td>
+								</tr>
+								<tr>
+									<td class="px-6 py-4 whitespace-nowrap text-gray-800">
+										مؤسسة العطاء الإنساني
+									</td>
+									<td class="px-6 py-4">
+										<div
+											class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+											data-alt="Partner 2 logo"
+											style="
+												background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCj4JcPoU1SRzBNE9Oij06EpyBG9jWK3gVn6bLPTUYrui-vaOY3flJpdIoFn8YlxTszQO_vM0xcZiZ6MyAXNE1d8Oe3DJKtzBtiMo7RnS-QXAHrhEpnOvPMXBx-ls34xcshnacDC4pxDjsVcYBfmyrpqZO-fmOnYgO-1MLe33iV_LoDoaaQ-aXYyZrpZp45MJRTPvdzpaiPEH0yTBilJLYkrH4wt9uObsdjTO7NuRUUsf0iXhImUzyldZ7W73bUOLZZrdMEf1n86W25');
+											"
+										></div>
+									</td>
+									<td
+										class="px-6 py-4 whitespace-nowrap text-primary hover:underline"
+									>
+										<a href="#">www.partner2.org</a>
+									</td>
+									<td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+										<button class="text-secondary hover:text-secondary/80 mr-4">
+											<span class="material-symbols-outlined">edit</span>
+										</button>
+										<button class="text-red-500 hover:text-red-700">
+											<span class="material-symbols-outlined">delete</span>
+										</button>
+									</td>
+								</tr>
+								<tr>
+									<td class="px-6 py-4 whitespace-nowrap text-gray-800">
+										صندوق التنمية الاجتماعية
+									</td>
+									<td class="px-6 py-4">
+										<div
+											class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+											data-alt="Partner 3 logo"
+											style="
+												background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAV8NoKyQ3NhDmTO8jhIC554mN990K3Rc8AugFQIlm-SMKGMg9pQeY5o3wGUOK_LGeNfvPUEXeMe90LZQMed81S4a4t6qhvqhSXg0IYgpQy9Yfkgndupu16TtT8Xw8HcBoazBgAfQEFPthPua_pu1sT57VSjDYw-hJXbKt28FeZVhnjdP1rXYvzJDKwCiWew8VzF9CHSrrzGER-Z77B1fzrhgNrXUg6TSk602gK4cGuhzdqLLsypjEEO2vJiS3xidiEexjo0NDlYepp');
+											"
+										></div>
+									</td>
+									<td
+										class="px-6 py-4 whitespace-nowrap text-primary hover:underline"
+									>
+										<a href="#">www.partner3.gov</a>
+									</td>
+									<td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+										<button class="text-secondary hover:text-secondary/80 mr-4">
+											<span class="material-symbols-outlined">edit</span>
+										</button>
+										<button class="text-red-500 hover:text-red-700">
+											<span class="material-symbols-outlined">delete</span>
+										</button>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</main>
+			</div>
+		</div>
+	</body>
+</html>

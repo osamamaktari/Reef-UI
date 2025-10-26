@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+	<head>
+		<meta charset="utf-8" />
+		<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+		<title>مؤسسة ريف للتنمية - الإعدادات</title>
+		<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+			rel="stylesheet"
+		/>
+		<link href="https://fonts.googleapis.com" rel="preconnect" />
+		<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+			rel="stylesheet"
+		/>
+		<script>
+			tailwind.config = {
+				theme: {
+					extend: {
+						colors: {
+							primary: "#669D00",
+							secondary: "#625A07",
+							background: "#F7F8FA",
+							card: "#FFFFFF",
+							text: "#212529",
+							border: "#E5E7EB",
+							"muted-text": "#6C757D",
+						},
+						fontFamily: {
+							display: ["'Noto Kufi Arabic'", "Inter", "sans-serif"],
+						},
+						borderRadius: {
+							DEFAULT: "0.5rem",
+							lg: "0.75rem",
+							xl: "1rem",
+							full: "9999px",
+						},
+						boxShadow: {
+							sm: "0 2px 4px 0 rgb(0 0 0 / 0.05)",
+						},
+					},
+				},
+			};
+		</script>
+		<style>
+			body {
+				font-family: "Noto Kufi Arabic", "Inter", sans-serif;
+			}
+		</style>
+	</head>
+	<body class="bg-background font-display text-text">
+		<div class="flex h-screen">
+			<aside
+				class="flex-shrink-0 w-64 bg-card border-l border-border flex flex-col"
+			>
+				<div class="flex items-center gap-3 p-4 border-b border-border-color">
+					<div
+						class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+						data-alt="Organization Logo"
+						style="
+							background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD1TXt5I2EKzgM2MEh7MtnwvnkfHYJ3ljARFFHQble2zKAvw1w0ED3H9Mf6QDi4TPDzMcoVfEgdwAhQQ_9Ej1IbNTP3K9RKTsMZbiGcrk1xvXSnhNPn2Higbqj9pPXy3IQTGGKPw00xIt0Jslvw8ikNUn5SGrBwN0TZIhSjv2CacIci6IzsDQDrLzpo1lZXLY07ahgwVD-olYeMJnpjR-c7SX1rziHocU6h00vW_M67zjmI6rIdCBcgAZ6UNonjIeg80mD7jtE86cfZ');
+						"
+					></div>
+					<h1 class="text-secondary text-lg font-bold">مؤسسة ريف</h1>
+				</div>
+				<nav class="flex-1 px-4 py-6 space-y-2">
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg bg-primary/10 text-primary font-bold"
+						href="../index.html"
+					>
+						<span class="material-symbols-outlined">dashboard</span>
+						<span>لوحة التحكم</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./users.html"
+					>
+						<span class="material-symbols-outlined">group</span>
+						<span>المستخدمون</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./projects.html"
+					>
+						<span class="material-symbols-outlined">assignment</span>
+						<span>المشاريع</span>
+					</a>
+					<!-- <a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">apps</span>
+						<span>البرامج</span>
+					</a> -->
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./events.html"
+					>
+						<span class="material-symbols-outlined">event</span>
+						<span>البرامج والفعاليات</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./news.html"
+					>
+						<span class="material-symbols-outlined">feed</span>
+						<span>الأخبار</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./success.html"
+					>
+						<span class="material-symbols-outlined">emoji_events</span>
+						<span>قصص النجاح</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./media.html"
+					>
+						<span class="material-symbols-outlined">perm_media</span>
+						<span>الوسائط</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./partner.html"
+					>
+						<span class="material-symbols-outlined">handshake</span>
+						<span>الشركاء</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">summarize</span>
+						<span>التقارير</span>
+					</a>
+				</nav>
+				<div class="px-4 py-4 border-t border-border">
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">settings</span>
+						<span>الإعدادات</span>
+					</a>
+				</div>
+			</aside>
+			<div class="flex-1 flex flex-col overflow-hidden">
+				<header class="flex-shrink-0 bg-card border-b border-border">
+					<div class="flex items-center justify-between h-16 px-6">
+						<div class="flex items-center gap-4">
+							<label class="relative">
+								<span
+									class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-muted-text"
+									>search</span
+								>
+								<input
+									class="w-64 h-10 px-10 pr-10 bg-background border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50"
+									placeholder="بحث..."
+									type="search"
+								/>
+							</label>
+						</div>
+						<div class="flex items-center gap-4">
+							<button
+								class="p-2 rounded-full text-muted-text hover:bg-gray-100"
+							>
+								<span class="material-symbols-outlined">translate</span>
+							</button>
+							<button
+								class="p-2 rounded-full text-muted-text hover:bg-gray-100"
+							>
+								<span class="material-symbols-outlined">light_mode</span>
+							</button>
+							<button
+								class="relative p-2 rounded-full text-muted-text hover:bg-gray-100"
+							>
+								<span class="material-symbols-outlined">notifications</span>
+								<span
+									class="absolute top-1 right-1.5 w-2 h-2 bg-primary rounded-full"
+								></span>
+							</button>
+							<div class="flex items-center gap-3">
+								<div
+									class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+									data-alt="User avatar"
+									style="
+										background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCCzuW-74hWd2rZtY5tUwn3eMdLbYheGHZWeGhudBxV35UIKv6F1b2ojUCJHmJe9Ho8ItKcUz1bW1AmktRiR65wniLr9f4k-wm6rT6XWKZeIBON7lpYOO3FNyWAkGDKuv9JjkGNcraheVRIt7k2-5X2vX6im025Oy2FsyltgQgt315v313zqdXVA9OLWsaNRPx8D9yevM8E-23SdahOqxwDplN_LgW_5U4gxz-JD-HgnjQPqqie7uXB82YAo3CbeoUSyjTfVTyV1emh');
+									"
+								></div>
+								<div class="flex flex-col text-right">
+									<span class="text-sm font-semibold text-secondary"
+										>المسؤول</span
+									>
+									<span class="text-xs text-muted-text">مدير النظام</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</header>
+				<main class="flex-1 overflow-y-auto p-8">
+					<h1 class="text-3xl font-bold mb-8 text-secondary">الإعدادات</h1>
+					<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+						<div class="lg:col-span-2 space-y-8">
+							<div
+								class="bg-card p-6 rounded-xl shadow-sm border border-border"
+							>
+								<h2
+									class="text-xl font-semibold mb-6 flex items-center gap-3 text-secondary"
+								>
+									<span class="material-symbols-outlined text-primary"
+										>person</span
+									>
+									المعلومات الشخصية
+								</h2>
+								<form class="space-y-6">
+									<div class="flex items-center gap-6">
+										<div class="relative">
+											<div
+												class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-24"
+												data-alt="User avatar"
+												style="
+													background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCCzuW-74hWd2rZtY5tUwn3eMdLbYheGHZWeGhudBxV35UIKv6F1b2ojUCJHmJe9Ho8ItKcUz1bW1AmktRiR65wniLr9f4k-wm6rT6XWKZeIBON7lpYOO3FNyWAkGDKuv9JjkGNcraheVRIt7k2-5X2vX6im025Oy2FsyltgQgt315v313zqdXVA9OLWsaNRPx8D9yevM8E-23SdahOqxwDplN_LgW_5U4gxz-JD-HgnjQPqqie7uXB82YAo3CbeoUSyjTfVTyV1emh');
+												"
+											></div>
+											<button
+												class="absolute bottom-0 right-0 bg-primary text-white p-1 rounded-full hover:bg-primary/90"
+											>
+												<span class="material-symbols-outlined text-base"
+													>edit</span
+												>
+											</button>
+										</div>
+										<div class="flex-1">
+											<label
+												class="block text-sm font-medium mb-2 text-muted-text"
+												for="fullName"
+												>الاسم الكامل</label
+											>
+											<input
+												class="w-full bg-background border border-border rounded-lg p-2.5 focus:outline-none focus:ring-2 focus:ring-primary/50"
+												id="fullName"
+												type="text"
+												value="المسؤول"
+											/>
+										</div>
+									</div>
+									<div>
+										<label
+											class="block text-sm font-medium mb-2 text-muted-text"
+											for="email"
+											>البريد الإلكتروني</label
+										>
+										<input
+											class="w-full bg-background border border-border rounded-lg p-2.5 focus:outline-none focus:ring-2 focus:ring-primary/50"
+											id="email"
+											type="email"
+											value="admin@reefdt.org"
+										/>
+									</div>
+									<div>
+										<label
+											class="block text-sm font-medium mb-2 text-muted-text"
+											for="password"
+											>كلمة المرور</label
+										>
+										<button class="text-primary hover:underline" type="button">
+											تغيير كلمة المرور
+										</button>
+									</div>
+									<div class="text-left">
+										<button
+											class="bg-primary text-white font-bold py-2.5 px-6 rounded-lg hover:bg-primary/90 transition-colors"
+											type="submit"
+										>
+											حفظ التغييرات
+										</button>
+									</div>
+								</form>
+							</div>
+							<div
+								class="bg-card p-6 rounded-xl shadow-sm border border-border"
+							>
+								<h2
+									class="text-xl font-semibold mb-6 flex items-center gap-3 text-secondary"
+								>
+									<span class="material-symbols-outlined text-primary"
+										>app_settings_alt</span
+									>
+									إعدادات التطبيق
+								</h2>
+								<div class="space-y-6">
+									<div class="flex items-center justify-between">
+										<div>
+											<h3 class="font-medium">الوضع الداكن</h3>
+											<p class="text-sm text-muted-text">
+												تبديل بين الوضع الفاتح والداكن.
+											</p>
+										</div>
+										<button
+											class="relative inline-flex items-center h-6 rounded-full w-11 transition-colors bg-gray-200"
+										>
+											<span
+												class="inline-block w-4 h-4 transform bg-white rounded-full transition-transform"
+											></span>
+										</button>
+									</div>
+									<div class="flex items-center justify-between">
+										<div>
+											<h3 class="font-medium">اتجاه الواجهة (RTL/LTR)</h3>
+											<p class="text-sm text-muted-text">
+												تغيير اتجاه واجهة المستخدم.
+											</p>
+										</div>
+										<button
+											class="relative inline-flex items-center h-6 rounded-full w-11 transition-colors bg-gray-200"
+										>
+											<span
+												class="inline-block w-4 h-4 transform bg-white translate-x-5 rounded-full transition-transform"
+											></span>
+										</button>
+									</div>
+									<div class="flex items-center justify-between">
+										<div>
+											<h3 class="font-medium">لغة الواجهة</h3>
+											<p class="text-sm text-muted-text">
+												اختر لغة العرض المفضلة لديك.
+											</p>
+										</div>
+										<div class="relative">
+											<select
+												class="w-40 bg-background border border-border rounded-lg p-2.5 appearance-none focus:outline-none focus:ring-2 focus:ring-primary/50 pr-8"
+											>
+												<option selected="">العربية</option>
+												<option>English</option>
+											</select>
+											<span
+												class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-muted-text pointer-events-none"
+												>expand_more</span
+											>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div
+							class="bg-card p-6 rounded-xl shadow-sm border border-border h-fit"
+						>
+							<h2
+								class="text-xl font-semibold mb-6 flex items-center gap-3 text-secondary"
+							>
+								<span class="material-symbols-outlined text-primary">tune</span>
+								التفضيلات
+							</h2>
+							<div class="space-y-6">
+								<div class="flex items-center justify-between">
+									<div>
+										<h3 class="font-medium">إشعارات البريد الإلكتروني</h3>
+										<p class="text-sm text-muted-text">
+											تلقي تحديثات عبر البريد الإلكتروني.
+										</p>
+									</div>
+									<label
+										class="relative inline-flex items-center cursor-pointer"
+									>
+										<input class="sr-only peer" type="checkbox" value="" />
+										<div
+											class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-primary/50 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:right-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"
+										></div>
+									</label>
+								</div>
+								<div class="flex items-center justify-between">
+									<div>
+										<h3 class="font-medium">إشعارات داخل التطبيق</h3>
+										<p class="text-sm text-muted-text">
+											إظهار الإشعارات داخل لوحة التحكم.
+										</p>
+									</div>
+									<label
+										class="relative inline-flex items-center cursor-pointer"
+									>
+										<input
+											checked=""
+											class="sr-only peer"
+											type="checkbox"
+											value=""
+										/>
+										<div
+											class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-primary/50 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:right-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"
+										></div>
+									</label>
+								</div>
+								<div class="flex items-center justify-between">
+									<div>
+										<h3 class="font-medium">النشرة الإخبارية</h3>
+										<p class="text-sm text-muted-text">
+											الاشتراك في النشرة الإخبارية.
+										</p>
+									</div>
+									<label
+										class="relative inline-flex items-center cursor-pointer"
+									>
+										<input class="sr-only peer" type="checkbox" value="" />
+										<div
+											class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-primary/50 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:right-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"
+										></div>
+									</label>
+								</div>
+							</div>
+						</div>
+					</div>
+				</main>
+			</div>
+		</div>
+	</body>
+</html>

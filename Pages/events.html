@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+	<head>
+		<meta charset="utf-8" />
+		<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+		<title>Admin Dashboard - مؤسسة ريف للتنمية</title>
+		<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;700&amp;display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+			rel="stylesheet"
+		/>
+		<script>
+			tailwind.config = {
+				theme: {
+					extend: {
+						colors: {
+							primary: "#669D00",
+							secondary: "#625A07",
+							background: "#F8F9FA",
+							"text-primary": "#212529",
+							"text-secondary": "#6C757D",
+							"border-color": "#DEE2E6",
+						},
+						fontFamily: {
+							display: ["Noto Kufi Arabic", "sans-serif"],
+						},
+						borderRadius: {
+							DEFAULT: "0.5rem",
+							lg: "0.75rem",
+							xl: "1rem",
+							full: "9999px",
+						},
+						boxShadow: {
+							soft: "0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.07)",
+						},
+					},
+				},
+			};
+		</script>
+		<style>
+			body {
+				font-family: "Noto Kufi Arabic", sans-serif;
+			}
+		</style>
+	</head>
+	<body class="bg-background font-display text-text-primary">
+		<div class="flex h-screen">
+			<aside
+				class="flex-shrink-0 w-64 bg-card border-l border-border flex flex-col"
+			>
+				<div class="flex items-center gap-3 p-4 border-b border-border-color">
+					<div
+						class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+						data-alt="Organization Logo"
+						style="
+							background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD1TXt5I2EKzgM2MEh7MtnwvnkfHYJ3ljARFFHQble2zKAvw1w0ED3H9Mf6QDi4TPDzMcoVfEgdwAhQQ_9Ej1IbNTP3K9RKTsMZbiGcrk1xvXSnhNPn2Higbqj9pPXy3IQTGGKPw00xIt0Jslvw8ikNUn5SGrBwN0TZIhSjv2CacIci6IzsDQDrLzpo1lZXLY07ahgwVD-olYeMJnpjR-c7SX1rziHocU6h00vW_M67zjmI6rIdCBcgAZ6UNonjIeg80mD7jtE86cfZ');
+						"
+					></div>
+					<h1 class="text-secondary text-lg font-bold">مؤسسة ريف</h1>
+				</div>
+				<nav class="flex-1 px-4 py-6 space-y-2">
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg bg-primary/10 text-primary font-bold"
+						href="../index.html"
+					>
+						<span class="material-symbols-outlined">dashboard</span>
+						<span>لوحة التحكم</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./users.html"
+					>
+						<span class="material-symbols-outlined">group</span>
+						<span>المستخدمون</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./projects.html"
+					>
+						<span class="material-symbols-outlined">assignment</span>
+						<span>المشاريع</span>
+					</a>
+					<!-- <a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">apps</span>
+						<span>البرامج</span>
+					</a> -->
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">event</span>
+						<span>البرامج والفعاليات</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./news.html"
+					>
+						<span class="material-symbols-outlined">feed</span>
+						<span>الأخبار</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./success.html"
+					>
+						<span class="material-symbols-outlined">emoji_events</span>
+						<span>قصص النجاح</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./media.html"
+					>
+						<span class="material-symbols-outlined">perm_media</span>
+						<span>الوسائط</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./partner.html"
+					>
+						<span class="material-symbols-outlined">handshake</span>
+						<span>الشركاء</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">summarize</span>
+						<span>التقارير</span>
+					</a>
+				</nav>
+				<div class="px-4 py-4 border-t border-border">
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./setting.html"
+					>
+						<span class="material-symbols-outlined">settings</span>
+						<span>الإعدادات</span>
+					</a>
+				</div>
+			</aside>
+			<main class="flex-1 flex flex-col overflow-hidden">
+				<header
+					class="flex items-center justify-between whitespace-nowrap border-b border-border-color px-6 py-3 bg-white shadow-sm"
+				>
+					<div class="flex items-center gap-4">
+						<button class="text-text-secondary">
+							<span class="material-symbols-outlined">menu</span>
+						</button>
+						<div class="relative w-64">
+							<span
+								class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-gray-400"
+								>search</span
+							>
+							<input
+								class="form-input w-full rounded-full border-border-color bg-background text-text-primary focus:border-primary focus:ring-primary pr-10"
+								placeholder="بحث..."
+								type="text"
+							/>
+						</div>
+					</div>
+					<div class="flex items-center gap-4">
+						<div class="flex items-center gap-2">
+							<span class="text-text-secondary">LTR</span>
+							<label
+								class="relative inline-flex items-center cursor-pointer"
+								for="rtl-switch"
+							>
+								<input
+									checked=""
+									class="sr-only peer"
+									id="rtl-switch"
+									type="checkbox"
+									value=""
+								/>
+								<div
+									class="w-11 h-6 bg-gray-200 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"
+								></div>
+							</label>
+							<span class="text-text-secondary font-bold">RTL</span>
+						</div>
+						<div class="flex items-center gap-2">
+							<span class="material-symbols-outlined text-secondary"
+								>light_mode</span
+							>
+							<label
+								class="relative inline-flex items-center cursor-pointer"
+								for="dark-mode-switch"
+							>
+								<input
+									class="sr-only peer"
+									id="dark-mode-switch"
+									type="checkbox"
+									value=""
+								/>
+								<div
+									class="w-11 h-6 bg-gray-200 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"
+								></div>
+							</label>
+							<span class="material-symbols-outlined text-text-secondary"
+								>dark_mode</span
+							>
+						</div>
+						<button class="relative text-text-secondary">
+							<span class="material-symbols-outlined">notifications</span>
+							<span class="absolute -top-1 -right-1 flex h-3 w-3">
+								<span
+									class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"
+								></span>
+								<span
+									class="relative inline-flex rounded-full h-3 w-3 bg-primary"
+								></span>
+							</span>
+						</button>
+						<div
+							class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+							data-alt="User Avatar"
+							style="
+								background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBSPQP8DEIEPzWpP7-ZmQJcnZATAlxmo9IURDHYjlUYBSh8K-DtZgZokwaodysJ65Y0QYGr9iYL97EEKkQyDlit2FJsX5VDUj2ej8zyVD2UdtdAY18EWqGOLYmxWDhHSVfgQnqkvBiXiKIB1Es0_0uB7Upcni0f9QwORaRQlLb_pVuI8SNbLX2_CoadNu55atPUI-63dp27c8wPYP9Gi9Aucsm6kGtjF-Su_FqoxrrHAfigjQ5HY7jXBssqeU-cg32u4d5xHBrzVSeP');
+							"
+						></div>
+					</div>
+				</header>
+				<div class="flex-1 p-6 overflow-y-auto bg-background">
+					<div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+						<h2 class="text-3xl font-bold text-secondary">
+							إدارة البرامج والفعاليات
+						</h2>
+						<button
+							class="flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-primary text-white font-bold shadow-soft hover:bg-primary/90 transition-colors"
+						>
+							<span class="material-symbols-outlined">add_circle</span>
+							<span>إنشاء جديد</span>
+						</button>
+					</div>
+					<div class="mb-6">
+						<div class="flex border-b border-border-color gap-8">
+							<a
+								class="flex flex-col items-center justify-center border-b-2 border-primary text-primary pb-3 pt-2"
+								href="#"
+							>
+								<p class="text-sm font-bold">البرامج</p>
+							</a>
+							<a
+								class="flex flex-col items-center justify-center border-b-2 border-transparent text-text-secondary hover:text-primary pb-3 pt-2"
+								href="#"
+							>
+								<p class="text-sm font-bold">الفعاليات</p>
+							</a>
+						</div>
+					</div>
+					<div
+						class="overflow-hidden rounded-xl border border-border-color bg-white shadow-soft"
+					>
+						<div class="overflow-x-auto">
+							<table class="w-full text-sm text-right text-text-secondary">
+								<thead class="text-xs text-secondary uppercase bg-gray-50">
+									<tr>
+										<th class="px-6 py-3" scope="col">العنوان</th>
+										<th class="px-6 py-3" scope="col">الوصف</th>
+										<th class="px-6 py-3" scope="col">الفئة المستهدفة</th>
+										<th class="px-6 py-3" scope="col">التاريخ / الوقت</th>
+										<th class="px-6 py-3" scope="col">المكان</th>
+										<th class="px-6 py-3 text-center" scope="col">الإجراءات</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr
+										class="bg-white border-b border-border-color hover:bg-gray-50"
+									>
+										<th
+											class="px-6 py-4 font-medium text-text-primary whitespace-nowrap"
+											scope="row"
+										>
+											برنامج التوعية المجتمعية
+										</th>
+										<td class="px-6 py-4">برنامج لإشراك المجتمع المحلي.</td>
+										<td class="px-6 py-4">الجمهور العام</td>
+										<td class="px-6 py-4">26-10-2023 10:00 صباحًا</td>
+										<td class="px-6 py-4">قاعة المجتمع</td>
+										<td class="px-6 py-4 text-center">
+											<button
+												class="text-secondary hover:text-secondary/80 mx-1"
+											>
+												<span class="material-symbols-outlined text-base"
+													>edit</span
+												>
+											</button>
+											<button class="text-red-600 hover:text-red-800 mx-1">
+												<span class="material-symbols-outlined text-base"
+													>delete</span
+												>
+											</button>
+										</td>
+									</tr>
+									<tr
+										class="bg-white border-b border-border-color hover:bg-gray-50"
+									>
+										<th
+											class="px-6 py-4 font-medium text-text-primary whitespace-nowrap"
+											scope="row"
+										>
+											ورشة عمل تمكين الشباب
+										</th>
+										<td class="px-6 py-4">
+											ورشة عمل لتمكين الشباب بمهارات جديدة.
+										</td>
+										<td class="px-6 py-4">الشباب</td>
+										<td class="px-6 py-4">15-11-2023 02:00 مساءً</td>
+										<td class="px-6 py-4">مركز الشباب</td>
+										<td class="px-6 py-4 text-center">
+											<button
+												class="text-secondary hover:text-secondary/80 mx-1"
+											>
+												<span class="material-symbols-outlined text-base"
+													>edit</span
+												>
+											</button>
+											<button class="text-red-600 hover:text-red-800 mx-1">
+												<span class="material-symbols-outlined text-base"
+													>delete</span
+												>
+											</button>
+										</td>
+									</tr>
+									<tr
+										class="bg-white border-b border-border-color hover:bg-gray-50"
+									>
+										<th
+											class="px-6 py-4 font-medium text-text-primary whitespace-nowrap"
+											scope="row"
+										>
+											ندوة صحة المرأة
+										</th>
+										<td class="px-6 py-4">ندوة حول صحة المرأة وعافيتها.</td>
+										<td class="px-6 py-4">النساء</td>
+										<td class="px-6 py-4">05-12-2023 11:00 صباحًا</td>
+										<td class="px-6 py-4">قاعة المؤتمرات أ</td>
+										<td class="px-6 py-4 text-center">
+											<button
+												class="text-secondary hover:text-secondary/80 mx-1"
+											>
+												<span class="material-symbols-outlined text-base"
+													>edit</span
+												>
+											</button>
+											<button class="text-red-600 hover:text-red-800 mx-1">
+												<span class="material-symbols-outlined text-base"
+													>delete</span
+												>
+											</button>
+										</td>
+									</tr>
+									<tr
+										class="bg-white border-b border-border-color hover:bg-gray-50"
+									>
+										<th
+											class="px-6 py-4 font-medium text-text-primary whitespace-nowrap"
+											scope="row"
+										>
+											حملة التوعية البيئية
+										</th>
+										<td class="px-6 py-4">
+											حملة لزيادة الوعي بالقضايا البيئية.
+										</td>
+										<td class="px-6 py-4">الجميع</td>
+										<td class="px-6 py-4">20-01-2024 09:00 صباحًا</td>
+										<td class="px-6 py-4">حديقة المدينة</td>
+										<td class="px-6 py-4 text-center">
+											<button
+												class="text-secondary hover:text-secondary/80 mx-1"
+											>
+												<span class="material-symbols-outlined text-base"
+													>edit</span
+												>
+											</button>
+											<button class="text-red-600 hover:text-red-800 mx-1">
+												<span class="material-symbols-outlined text-base"
+													>delete</span
+												>
+											</button>
+										</td>
+									</tr>
+									<tr class="bg-white hover:bg-gray-50">
+										<th
+											class="px-6 py-4 font-medium text-text-primary whitespace-nowrap"
+											scope="row"
+										>
+											محو الأمية الرقمية لكبار السن
+										</th>
+										<td class="px-6 py-4">
+											برنامج لتعليم محو الأمية الرقمية لكبار السن.
+										</td>
+										<td class="px-6 py-4">كبار السن</td>
+										<td class="px-6 py-4">10-02-2024 03:00 مساءً</td>
+										<td class="px-6 py-4">المكتبة</td>
+										<td class="px-6 py-4 text-center">
+											<button
+												class="text-secondary hover:text-secondary/80 mx-1"
+											>
+												<span class="material-symbols-outlined text-base"
+													>edit</span
+												>
+											</button>
+											<button class="text-red-600 hover:text-red-800 mx-1">
+												<span class="material-symbols-outlined text-base"
+													>delete</span
+												>
+											</button>
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+				</div>
+			</main>
+		</div>
+	</body>
+</html>

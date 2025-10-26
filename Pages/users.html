@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+	<head>
+		<meta charset="utf-8" />
+		<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+		<title>إدارة المستخدمين - مؤسسة ريف للتنمية</title>
+		<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+			rel="stylesheet"
+		/>
+		<link href="https://fonts.googleapis.com" rel="preconnect" />
+		<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&amp;family=Noto+Kufi+Arabic:wght@400;500;700;800;900&amp;display=swap"
+			rel="stylesheet"
+		/>
+		<script>
+			tailwind.config = {
+				darkMode: "class",
+				theme: {
+					extend: {
+						colors: {
+							primary: "#669D00",
+							secondary: "#625A07",
+							"background-light": "#F8F9FA",
+							"background-dark": "#1A1A1A",
+							"text-light": "#212529",
+							"text-dark": "#EAEAEA",
+							"border-light": "#DEE2E6",
+							"border-dark": "#2a3a1f",
+						},
+						fontFamily: {
+							display: ["Noto Kufi Arabic", "Inter", "sans-serif"],
+						},
+						borderRadius: {
+							DEFAULT: "0.5rem",
+							lg: "0.75rem",
+							xl: "1rem",
+							full: "9999px",
+						},
+					},
+				},
+			};
+		</script>
+	</head>
+	<body class="bg-background-light font-display text-text-light">
+		<div class="flex min-h-screen">
+			<aside
+				class="flex-shrink-0 w-64 bg-card border-l border-border flex flex-col"
+			>
+				<div class="flex items-center gap-3 p-4 border-b border-border-color">
+					<div
+						class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+						data-alt="Organization Logo"
+						style="
+							background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD1TXt5I2EKzgM2MEh7MtnwvnkfHYJ3ljARFFHQble2zKAvw1w0ED3H9Mf6QDi4TPDzMcoVfEgdwAhQQ_9Ej1IbNTP3K9RKTsMZbiGcrk1xvXSnhNPn2Higbqj9pPXy3IQTGGKPw00xIt0Jslvw8ikNUn5SGrBwN0TZIhSjv2CacIci6IzsDQDrLzpo1lZXLY07ahgwVD-olYeMJnpjR-c7SX1rziHocU6h00vW_M67zjmI6rIdCBcgAZ6UNonjIeg80mD7jtE86cfZ');
+						"
+					></div>
+					<h1 class="text-secondary text-lg font-bold">مؤسسة ريف</h1>
+				</div>
+				<nav class="flex-1 px-4 py-6 space-y-2">
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg bg-primary/10 text-primary font-bold"
+						href="../index.html"
+					>
+						<span class="material-symbols-outlined">dashboard</span>
+						<span>لوحة التحكم</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">group</span>
+						<span>المستخدمون</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./projects.html"
+					>
+						<span class="material-symbols-outlined">assignment</span>
+						<span>المشاريع</span>
+					</a>
+					<!-- <a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">apps</span>
+						<span>البرامج</span>
+					</a> -->
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./events.html"
+					>
+						<span class="material-symbols-outlined">event</span>
+						<span>البرامج والفعاليات</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./news.html"
+					>
+						<span class="material-symbols-outlined">feed</span>
+						<span>الأخبار</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">emoji_events</span>
+						<span>قصص النجاح</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./media.html"
+					>
+						<span class="material-symbols-outlined">perm_media</span>
+						<span>الوسائط</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./partner.html"
+					>
+						<span class="material-symbols-outlined">handshake</span>
+						<span>الشركاء</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">summarize</span>
+						<span>التقارير</span>
+					</a>
+				</nav>
+				<div class="px-4 py-4 border-t border-border">
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./setting.html"
+					>
+						<span class="material-symbols-outlined">settings</span>
+						<span>الإعدادات</span>
+					</a>
+				</div>
+			</aside>
+			<main class="flex-1 flex flex-col w-64">
+				<header
+					class="flex items-center justify-between p-4 border-b border-border-light bg-white shadow-sm"
+				>
+					<div class="flex items-center gap-4">
+						<label
+							class="flex items-center bg-background-light rounded-lg shadow-inner w-96"
+						>
+							<span class="material-symbols-outlined text-gray-500 pl-3 pr-2"
+								>search</span
+							>
+							<input
+								class="form-input flex-1 bg-transparent border-none focus:ring-0 placeholder:text-gray-500 text-text-light"
+								placeholder="بحث سريع..."
+								type="text"
+							/>
+						</label>
+					</div>
+					<div class="flex items-center gap-4">
+						<button
+							class="p-2 rounded-full text-secondary/80 hover:bg-gray-100"
+						>
+							<span class="material-symbols-outlined">language</span>
+						</button>
+						<button
+							class="p-2 rounded-full text-secondary/80 hover:bg-gray-100"
+						>
+							<span class="material-symbols-outlined">light_mode</span>
+						</button>
+						<button
+							class="p-2 rounded-full text-secondary/80 hover:bg-gray-100 relative"
+						>
+							<span class="material-symbols-outlined">notifications</span>
+							<span
+								class="absolute top-1 right-1 block h-2 w-2 rounded-full bg-red-500"
+							></span>
+						</button>
+						<div class="h-8 w-px bg-border-light"></div>
+						<div class="flex items-center gap-3">
+							<div
+								class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+								data-alt="User avatar with initials AR"
+								style="
+									background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBU9KT49wiEWkWxTgi5FVVCfASynwdnXhLDiUocYnt94jlP4lTdyrErQpXvaBOOKqhWjDBEM6pJ7NGWX0tGRq-UwWm4CnSX--nuHHiOkJUHe2igi0m8LF0xfioeqGTeQKrY-TrAeXNu8CVajuS-ZBBN2jRdE5Scv8QQOZwlwzrWufNtv1arr_7kZxIMU5lfsdPg0PdUGOeAp9M2smo0iyNLJiDuwoRTH-9yCH713MCf7f0boxv5DjD6b9XbTWKWk5m10JSemM2lKPz5');
+								"
+							></div>
+							<div class="text-right">
+								<p class="text-sm font-semibold text-secondary">أحمد الراجحي</p>
+								<p class="text-xs text-gray-500">مسؤول النظام</p>
+							</div>
+							<button
+								class="p-1 rounded-full text-secondary/80 hover:bg-gray-100"
+							>
+								<span class="material-symbols-outlined">expand_more</span>
+							</button>
+						</div>
+					</div>
+				</header>
+				<div class="flex-1 p-8">
+					<div class="flex justify-between items-center mb-6">
+						<h2 class="text-3xl font-black text-secondary tracking-tight">
+							إدارة المستخدمين
+						</h2>
+						<button
+							class="flex items-center gap-2 bg-primary text-white font-bold py-2 px-4 rounded-lg shadow-md hover:bg-primary/90 transition-colors"
+						>
+							<span class="material-symbols-outlined">add</span>
+							<span>إضافة مستخدم جديد</span>
+						</button>
+					</div>
+					<div class="flex gap-2 mb-6">
+						<button
+							class="px-4 py-2 text-sm font-medium rounded-lg bg-primary text-white"
+						>
+							الكل
+						</button>
+						<button
+							class="px-4 py-2 text-sm font-medium rounded-lg bg-white text-text-light hover:bg-gray-100 border border-border-light"
+						>
+							نشط
+						</button>
+						<button
+							class="px-4 py-2 text-sm font-medium rounded-lg bg-white text-text-light hover:bg-gray-100 border border-border-light"
+						>
+							معلق
+						</button>
+					</div>
+					<div class="bg-white rounded-xl shadow-lg overflow-hidden">
+						<div class="overflow-x-auto">
+							<table class="w-full text-right">
+								<thead class="border-b border-border-light bg-gray-50">
+									<tr>
+										<th class="p-4 w-12">
+											<input
+												class="form-checkbox rounded border-gray-300 text-primary focus:ring-primary/50"
+												type="checkbox"
+											/>
+										</th>
+										<th
+											class="p-4 text-sm font-semibold text-gray-500 uppercase tracking-wider"
+										>
+											المستخدم
+										</th>
+										<th
+											class="p-4 text-sm font-semibold text-gray-500 uppercase tracking-wider"
+										>
+											البريد الإلكتروني
+										</th>
+										<th
+											class="p-4 text-sm font-semibold text-gray-500 uppercase tracking-wider"
+										>
+											الدور
+										</th>
+										<th
+											class="p-4 text-sm font-semibold text-gray-500 uppercase tracking-wider"
+										>
+											الحالة
+										</th>
+										<th
+											class="p-4 text-sm font-semibold text-gray-500 uppercase tracking-wider"
+										>
+											آخر تسجيل دخول
+										</th>
+										<th
+											class="p-4 text-sm font-semibold text-gray-500 uppercase tracking-wider"
+										>
+											آخر نشاط
+										</th>
+										<th
+											class="p-4 text-sm font-semibold text-gray-500 uppercase tracking-wider"
+										>
+											الإجراءات
+										</th>
+									</tr>
+								</thead>
+								<tbody class="divide-y divide-border-light">
+									<tr class="hover:bg-gray-50 transition-colors">
+										<td class="p-4">
+											<input
+												class="form-checkbox rounded border-gray-300 text-primary focus:ring-primary/50"
+												type="checkbox"
+											/>
+										</td>
+										<td class="p-4 whitespace-nowrap">
+											<div class="flex items-center gap-3">
+												<div
+													class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+													data-alt="Avatar for أحمد محمود"
+													style="
+														background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuACn_CcPzCj98WewE-pxfJFt95_IDOCaFhEWHxDZmGhFiN-du257fMCpgNruXoxuwsf3YWOUolBcIYZ6XTK3WLa2MNOHOEO8UXhRhloi1glCJ63LOMhCUWYsOkR45rradRkAgujRtcLlcHuBoXumNq-FTxoOhm4RlQKtQ6PV3_HwmK4xunpo7CgWQrebvPPcF58xU7n5Z7htOLri98HVMSJVkmxFrhEOSPXdVSdzj3mNnbhyxUjj-B5mups9YYBhK-_HSBJh7hiu_HS');
+													"
+												></div>
+												<span class="font-medium text-text-light"
+													>أحمد محمود</span
+												>
+											</div>
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">
+											ahmad.mahmoud@example.com
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">مسؤول</td>
+										<td class="p-4 whitespace-nowrap">
+											<span
+												class="px-3 py-1 text-xs font-bold text-green-800 bg-green-100 rounded-full"
+												>نشط</span
+											>
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">
+											27 أكتوبر 2023, 10:30 ص
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">
+											27 أكتوبر 2023, 11:00 ص
+										</td>
+										<td class="p-4 whitespace-nowrap">
+											<div class="flex gap-2">
+												<button
+													class="p-2 rounded-lg hover:bg-gray-200 text-gray-500"
+												>
+													<span class="material-symbols-outlined text-lg"
+														>visibility</span
+													>
+												</button>
+												<button
+													class="p-2 rounded-lg hover:bg-gray-200 text-gray-500"
+												>
+													<span class="material-symbols-outlined text-lg"
+														>edit</span
+													>
+												</button>
+												<button
+													class="p-2 rounded-lg hover:bg-gray-200 text-red-500"
+												>
+													<span class="material-symbols-outlined text-lg"
+														>delete</span
+													>
+												</button>
+											</div>
+										</td>
+									</tr>
+									<tr class="hover:bg-gray-50 transition-colors">
+										<td class="p-4">
+											<input
+												class="form-checkbox rounded border-gray-300 text-primary focus:ring-primary/50"
+												type="checkbox"
+											/>
+										</td>
+										<td class="p-4 whitespace-nowrap">
+											<div class="flex items-center gap-3">
+												<div
+													class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+													data-alt="Avatar for فاطمة علي"
+													style="
+														background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAA8AWfJip197n9as1IFNZG-ViMCvCw8AHyMqEZRHctzffMZ3cwqVO0g3GNPq2eNaGInbHr5s_9BoPfgnjwLVYPoXV6d9OfBrqaFf6Zioq4SFHMOot_jmyaeqiVn5w04aSE4C0RTO7ry80WO5r4_mPo58ZKPEIj6exGkEKA9KCCYGmjUA2DEiGjbW8Re9xcNj9wzCqugdn1PfqCMubw8nTQ8Ziq5Voh6TQMa9A3-ND6kdqXtwWRCaDsdY1a2-RNohtxNz7oEzmTTs45');
+													"
+												></div>
+												<span class="font-medium text-text-light"
+													>فاطمة علي</span
+												>
+											</div>
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">
+											fatima.ali@example.com
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">محرر</td>
+										<td class="p-4 whitespace-nowrap">
+											<span
+												class="px-3 py-1 text-xs font-bold text-green-800 bg-green-100 rounded-full"
+												>نشط</span
+											>
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">
+											27 أكتوبر 2023, 09:45 ص
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">
+											27 أكتوبر 2023, 10:15 ص
+										</td>
+										<td class="p-4 whitespace-nowrap">
+											<div class="flex gap-2">
+												<button
+													class="p-2 rounded-lg hover:bg-gray-200 text-gray-500"
+												>
+													<span class="material-symbols-outlined text-lg"
+														>visibility</span
+													>
+												</button>
+												<button
+													class="p-2 rounded-lg hover:bg-gray-200 text-gray-500"
+												>
+													<span class="material-symbols-outlined text-lg"
+														>edit</span
+													>
+												</button>
+												<button
+													class="p-2 rounded-lg hover:bg-gray-200 text-red-500"
+												>
+													<span class="material-symbols-outlined text-lg"
+														>delete</span
+													>
+												</button>
+											</div>
+										</td>
+									</tr>
+									<tr class="hover:bg-gray-50 transition-colors">
+										<td class="p-4">
+											<input
+												class="form-checkbox rounded border-gray-300 text-primary focus:ring-primary/50"
+												type="checkbox"
+											/>
+										</td>
+										<td class="p-4 whitespace-nowrap">
+											<div class="flex items-center gap-3">
+												<div
+													class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+													data-alt="Avatar for محمد حسن"
+													style="
+														background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDOe-DGgLeyWgpr3LQJukWh0rfuLWrBLzAIfTsCmBZ3cTLkqti8OH5Styy2-OXc6F_e11I1QNXX2ips1fv9AMHFl4znWn82Z15UZCGHl9rT1cgdwVwf_89r3xKqBkrIGdCYgl0r7fDHnTJK0K2rXtFuUv1KQvwCU6QCCDZ43ZMu3KIXWS883l3Fr2PoFKLPhHNtM8oXjxoVT5to1eHeu2hWF7yF-xqZz9IsQg5N9sZANE0kFJTxK5V5PPY3JZ_4dECQVAwm_5JUtzvV');
+													"
+												></div>
+												<span class="font-medium text-text-light"
+													>محمد حسن</span
+												>
+											</div>
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">
+											mohamed.hassan@example.com
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">مشاهد</td>
+										<td class="p-4 whitespace-nowrap">
+											<span
+												class="px-3 py-1 text-xs font-bold text-yellow-800 bg-yellow-100 rounded-full"
+												>معلق</span
+											>
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">
+											26 أكتوبر 2023, 03:20 م
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">
+											26 أكتوبر 2023, 03:20 م
+										</td>
+										<td class="p-4 whitespace-nowrap">
+											<div class="flex gap-2">
+												<button
+													class="p-2 rounded-lg hover:bg-gray-200 text-gray-500"
+												>
+													<span class="material-symbols-outlined text-lg"
+														>visibility</span
+													>
+												</button>
+												<button
+													class="p-2 rounded-lg hover:bg-gray-200 text-gray-500"
+												>
+													<span class="material-symbols-outlined text-lg"
+														>edit</span
+													>
+												</button>
+												<button
+													class="p-2 rounded-lg hover:bg-gray-200 text-red-500"
+												>
+													<span class="material-symbols-outlined text-lg"
+														>delete</span
+													>
+												</button>
+											</div>
+										</td>
+									</tr>
+									<tr class="hover:bg-gray-50 transition-colors">
+										<td class="p-4">
+											<input
+												class="form-checkbox rounded border-gray-300 text-primary focus:ring-primary/50"
+												type="checkbox"
+											/>
+										</td>
+										<td class="p-4 whitespace-nowrap">
+											<div class="flex items-center gap-3">
+												<div
+													class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+													data-alt="Avatar for سارة إبراهيم"
+													style="
+														background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAA9ebqmo1RS3RV_fBExOXUdQL0vY9rb6h9Yq2ec924StPKy1y9pbXWjcOUq17PW8qh0LgAlahlgYkJ-ZC4w9tfJMQPDxZqRW5TJ3Nbakg2R19JA-EuDJbXP86Nd3YaW7d_ESbjtmY-wB0sFz4pXHh0AWDATUlHndler0KFGbn4qs4w0XpKUm-S68f8jyg6wqUcCY0aJKoaVtsmj_lCNsoQrBNXUspXvo3QPDM0gMMnKzpLX77SmIdWFcIyFJ9teu5AsMLXTMS8h5M2');
+													"
+												></div>
+												<span class="font-medium text-text-light"
+													>سارة إبراهيم</span
+												>
+											</div>
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">
+											sara.ibrahim@example.com
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">محرر</td>
+										<td class="p-4 whitespace-nowrap">
+											<span
+												class="px-3 py-1 text-xs font-bold text-green-800 bg-green-100 rounded-full"
+												>نشط</span
+											>
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">
+											27 أكتوبر 2023, 11:00 ص
+										</td>
+										<td class="p-4 text-gray-600 whitespace-nowrap">
+											27 أكتوبر 2023, 11:30 ص
+										</td>
+										<td class="p-4 whitespace-nowrap">
+											<div class="flex gap-2">
+												<button
+													class="p-2 rounded-lg hover:bg-gray-200 text-gray-500"
+												>
+													<span class="material-symbols-outlined text-lg"
+														>visibility</span
+													>
+												</button>
+												<button
+													class="p-2 rounded-lg hover:bg-gray-200 text-gray-500"
+												>
+													<span class="material-symbols-outlined text-lg"
+														>edit</span
+													>
+												</button>
+												<button
+													class="p-2 rounded-lg hover:bg-gray-200 text-red-500"
+												>
+													<span class="material-symbols-outlined text-lg"
+														>delete</span
+													>
+												</button>
+											</div>
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+						<div
+							class="p-4 flex justify-between items-center text-sm text-gray-500"
+						>
+							<span>عرض 1-4 من 25 مستخدم</span>
+							<div class="flex gap-1">
+								<button class="px-3 py-1 rounded-md hover:bg-gray-100">
+									السابق
+								</button>
+								<button class="px-3 py-1 rounded-md bg-primary text-white">
+									1
+								</button>
+								<button class="px-3 py-1 rounded-md hover:bg-gray-100">
+									2
+								</button>
+								<button class="px-3 py-1 rounded-md hover:bg-gray-100">
+									3
+								</button>
+								<button class="px-3 py-1 rounded-md hover:bg-gray-100">
+									التالي
+								</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</main>
+		</div>
+	</body>
+</html>

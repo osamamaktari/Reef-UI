@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+	<head>
+		<meta charset="utf-8" />
+		<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+		<title>إدارة الأخبار - مؤسسة ريف للتنمية</title>
+		<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600;700&amp;display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+			rel="stylesheet"
+		/>
+		<script>
+			tailwind.config = {
+				theme: {
+					extend: {
+						colors: {
+							primary: "#669D00",
+							secondary: "#625A07",
+							"background-light": "#F8F9FA",
+							"card-light": "#FFFFFF",
+							"text-light-primary": "#1F2937",
+							"text-light-secondary": "#6B7280",
+							"border-light": "#E5E7EB",
+						},
+						fontFamily: {
+							display: ["Noto Kufi Arabic", "sans-serif"],
+						},
+						borderRadius: {
+							DEFAULT: "0.5rem",
+							lg: "0.75rem",
+							xl: "1rem",
+							full: "9999px",
+						},
+						boxShadow: {
+							sm: "0 1px 2px 0 rgb(0 0 0 / 0.05)",
+							DEFAULT:
+								"0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)",
+							md: "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
+						},
+					},
+				},
+			};
+		</script>
+		<style>
+			.material-symbols-outlined {
+				font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+			}
+		</style>
+	</head>
+	<body class="bg-background-light font-display text-text-light-primary">
+		<div class="flex h-screen">
+			<aside
+				class="flex-shrink-0 w-64 bg-card border-l border-border flex flex-col"
+			>
+				<div class="flex items-center gap-3 p-4 border-b border-border-color">
+					<div
+						class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+						data-alt="Organization Logo"
+						style="
+							background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD1TXt5I2EKzgM2MEh7MtnwvnkfHYJ3ljARFFHQble2zKAvw1w0ED3H9Mf6QDi4TPDzMcoVfEgdwAhQQ_9Ej1IbNTP3K9RKTsMZbiGcrk1xvXSnhNPn2Higbqj9pPXy3IQTGGKPw00xIt0Jslvw8ikNUn5SGrBwN0TZIhSjv2CacIci6IzsDQDrLzpo1lZXLY07ahgwVD-olYeMJnpjR-c7SX1rziHocU6h00vW_M67zjmI6rIdCBcgAZ6UNonjIeg80mD7jtE86cfZ');
+						"
+					></div>
+					<h1 class="text-secondary text-lg font-bold">مؤسسة ريف</h1>
+				</div>
+				<nav class="flex-1 px-4 py-6 space-y-2">
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg bg-primary/10 text-primary font-bold"
+						href="../index.html"
+					>
+						<span class="material-symbols-outlined">dashboard</span>
+						<span>لوحة التحكم</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./users.html"
+					>
+						<span class="material-symbols-outlined">group</span>
+						<span>المستخدمون</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./projects.html"
+					>
+						<span class="material-symbols-outlined">assignment</span>
+						<span>المشاريع</span>
+					</a>
+					<!-- <a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">apps</span>
+						<span>البرامج</span>
+					</a> -->
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./events.html"
+					>
+						<span class="material-symbols-outlined">event</span>
+						<span>البرامج والفعاليات</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">feed</span>
+						<span>الأخبار</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./success.html"
+					>
+						<span class="material-symbols-outlined">emoji_events</span>
+						<span>قصص النجاح</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./media.html"
+					>
+						<span class="material-symbols-outlined">perm_media</span>
+						<span>الوسائط</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./partner.html"
+					>
+						<span class="material-symbols-outlined">handshake</span>
+						<span>الشركاء</span>
+					</a>
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="#"
+					>
+						<span class="material-symbols-outlined">summarize</span>
+						<span>التقارير</span>
+					</a>
+				</nav>
+				<div class="px-4 py-4 border-t border-border">
+					<a
+						class="flex items-center gap-3 px-4 py-2.5 rounded-lg text-text-secondary hover:bg-primary/10 hover:text-primary transition-colors"
+						href="./setting.html"
+					>
+						<span class="material-symbols-outlined">settings</span>
+						<span>الإعدادات</span>
+					</a>
+				</div>
+			</aside>
+			<div class="flex-1 flex flex-col overflow-hidden">
+				<header
+					class="bg-card-light border-b border-border-light h-20 flex items-center justify-between px-8 shadow-sm"
+				>
+					<div class="flex items-center">
+						<button class="text-text-light-secondary md:hidden">
+							<span class="material-symbols-outlined">menu</span>
+						</button>
+						<div class="relative hidden md:block">
+							<span
+								class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-text-light-secondary"
+								>search</span
+							>
+							<input
+								class="bg-background-light border border-border-light rounded-lg py-2 pr-10 pl-4 w-64 focus:outline-none focus:ring-2 focus:ring-primary/50"
+								placeholder="ابحث..."
+								type="text"
+							/>
+						</div>
+					</div>
+					<div class="flex items-center space-x-6 space-x-reverse">
+						<button class="text-text-light-secondary relative">
+							<span class="material-symbols-outlined">notifications</span>
+							<span
+								class="absolute -top-1 -right-1 h-2 w-2 rounded-full bg-red-500"
+							></span>
+						</button>
+						<div class="relative">
+							<button class="flex items-center space-x-2 space-x-reverse">
+								<img
+									class="h-10 w-10 rounded-full object-cover"
+									data-alt="User avatar"
+									src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtVJ4bfldfay6Bs4ikB_IQgbiZQhIiPBlQD14g3ZujXJIXRSc1cB-QmtjZ50Jdy6B9ydjCLfkvRHIEY0lWWwtRtKHDkpeL4d-AfSDzccAWPNuzpCzToRfWrsAzff9_yVcEHtYU-kLxIxOEod9epgTzFx-QYN8BsL_t538EPyKov_LhSRDl4lbX3mNS7flRYj-WgVnK0c49l0F_5ZfY_7jIFunE_ILiIIOxY5MEqJO2nEBxoedKtX2Be1NgmDlrayVfMdg0RaFoTkHZ"
+								/>
+								<span class="hidden sm:inline text-text-light-primary"
+									>أحمد علي</span
+								>
+								<span
+									class="material-symbols-outlined hidden sm:inline text-text-light-secondary"
+									>expand_more</span
+								>
+							</button>
+						</div>
+					</div>
+				</header>
+				<main class="flex-1 overflow-y-auto p-8">
+					<div class="flex justify-between items-center mb-6">
+						<div>
+							<h2 class="text-3xl font-bold text-secondary">إدارة الأخبار</h2>
+							<div
+								class="flex items-center text-sm text-text-light-secondary mt-1"
+							>
+								<a class="hover:text-primary" href="#">لوحة التحكم</a>
+								<span class="mx-2">/</span>
+								<span>الأخبار</span>
+							</div>
+						</div>
+						<button
+							class="bg-primary hover:bg-primary/90 text-white font-bold py-2 px-4 rounded-lg flex items-center space-x-2 space-x-reverse shadow-md hover:shadow-lg transition-shadow"
+						>
+							<span class="material-symbols-outlined">add_circle</span>
+							<span>إضافة خبر جديد</span>
+						</button>
+					</div>
+					<div
+						class="bg-card-light p-4 rounded-lg shadow-sm mb-6 flex flex-wrap gap-4 items-center"
+					>
+						<div class="flex-grow">
+							<label class="relative block">
+								<span
+									class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-text-light-secondary"
+									>search</span
+								>
+								<input
+									class="w-full bg-background-light border-border-light border rounded-md py-2 pr-10 pl-4 focus:outline-none focus:ring-2 focus:ring-primary/50"
+									placeholder="ابحث عن خبر..."
+									type="text"
+								/>
+							</label>
+						</div>
+						<div class="flex-grow">
+							<select
+								class="w-full bg-background-light border-border-light border rounded-md py-2 px-3 focus:outline-none focus:ring-2 focus:ring-primary/50"
+							>
+								<option>كل التصنيفات</option>
+								<option>تنمية مجتمعية</option>
+								<option>مشاريع زراعية</option>
+								<option>تمكين المرأة</option>
+							</select>
+						</div>
+						<div class="flex-grow">
+							<input
+								class="w-full bg-background-light border-border-light border rounded-md py-2 px-3 focus:outline-none focus:ring-2 focus:ring-primary/50"
+								type="date"
+							/>
+						</div>
+						<button
+							class="bg-gray-200 text-text-light-primary font-semibold py-2 px-4 rounded-lg hover:bg-gray-300"
+						>
+							تطبيق الفلاتر
+						</button>
+					</div>
+					<div class="space-y-4">
+						<div
+							class="bg-card-light p-4 rounded-lg shadow-md flex items-center space-x-4 space-x-reverse"
+						>
+							<img
+								class="w-32 h-20 object-cover rounded-md"
+								data-alt="An abstract image representing a news article"
+								src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkX7CqlqEWk_rjiN8GJGp68pydMnvTKZHgq9YA_XzdJbFhLhTy4xU2h4vaAYW3Ek4plJZDKy4n2GSx3AmlpPazR2zZ0atzdSptD9Eky6OprNDJp5OsO5oKjjnIbfW6FV_S4Es4C6MImSMpKx2dtfMNijGswB8VmEDK-ejbfFxO2iijgyGvyZa3gK1goag9YzycaGjz1IGBGSwbQAFz5CVYcSIOBMfAMgQ6FAT4uS8liMs1DMeyVslRiYYRB48XU0pgSHKeE6MDioqv"
+							/>
+							<div class="flex-1">
+								<h3 class="font-bold text-lg text-secondary">
+									إطلاق مشروع المياه الجديد في قرية الأمل
+								</h3>
+								<div
+									class="flex items-center space-x-4 space-x-reverse text-sm text-text-light-secondary mt-1"
+								>
+									<span
+										class="bg-blue-100 text-blue-800 px-2 py-0.5 rounded-full font-medium"
+										>تنمية مجتمعية</span
+									>
+									<div class="flex items-center">
+										<span class="material-symbols-outlined text-base ml-1"
+											>calendar_today</span
+										>
+										<span>منشور: 15 يونيو 2024</span>
+									</div>
+								</div>
+							</div>
+							<div class="flex items-center space-x-2 space-x-reverse">
+								<button
+									class="text-text-light-secondary hover:text-primary p-2 rounded-full hover:bg-gray-100"
+								>
+									<span class="material-symbols-outlined">edit</span>
+								</button>
+								<button
+									class="text-text-light-secondary hover:text-red-500 p-2 rounded-full hover:bg-gray-100"
+								>
+									<span class="material-symbols-outlined">delete</span>
+								</button>
+							</div>
+						</div>
+						<div
+							class="bg-card-light p-4 rounded-lg shadow-md flex items-center space-x-4 space-x-reverse"
+						>
+							<img
+								class="w-32 h-20 object-cover rounded-md"
+								data-alt="An abstract image representing a scheduled news article"
+								src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4NKBg-OZ4V94v2rVqNt5Kot9ov7yppD1Wxubo-kIux9PG-xzbMK4lFHtF1pzPUSFnFdKspeCTYjcFW7J4GS116zSVyZGeXkPlDdGhjHWqH8yWP6I5qWEkvm2CuWtd6BBuHIS9pVdSifE2sid2QQ7E8KW0crtyUSOlKBcqJiYYB1KoYe7gHZcMT5S8RXFQR7zTerTCFYqxlsbRKg2v1MtBRGiL0t4hahRCVlSkYzhtTrPpYfX6LU-bDy77592v8q_kBs-6gy6Qjb96"
+							/>
+							<div class="flex-1">
+								<h3 class="font-bold text-lg text-secondary">
+									ورشة عمل حول التقنيات الزراعية الحديثة
+								</h3>
+								<div
+									class="flex items-center space-x-4 space-x-reverse text-sm text-text-light-secondary mt-1"
+								>
+									<span
+										class="bg-purple-100 text-purple-800 px-2 py-0.5 rounded-full font-medium"
+										>مشاريع زراعية</span
+									>
+									<div class="flex items-center">
+										<span class="material-symbols-outlined text-base ml-1"
+											>schedule</span
+										>
+										<span>مجدول: 20 يوليو 2024</span>
+									</div>
+								</div>
+							</div>
+							<div class="flex items-center space-x-2 space-x-reverse">
+								<button
+									class="text-text-light-secondary hover:text-primary p-2 rounded-full hover:bg-gray-100"
+								>
+									<span class="material-symbols-outlined">edit</span>
+								</button>
+								<button
+									class="text-text-light-secondary hover:text-red-500 p-2 rounded-full hover:bg-gray-100"
+								>
+									<span class="material-symbols-outlined">delete</span>
+								</button>
+							</div>
+						</div>
+						<div
+							class="bg-card-light p-4 rounded-lg shadow-md flex items-center space-x-4 space-x-reverse"
+						>
+							<img
+								class="w-32 h-20 object-cover rounded-md"
+								data-alt="An abstract image representing another news article"
+								src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwQGXWQmWZPgKbUF5jxwaarNnIqFTcB3WcTSSg55dWjoNrhWIaTemEzFNVbQQIC9Q8fm4LxtlHAoOLl-Jv6jWxCATI_Tx6iUN8BG8fyDjZdYRdB_GHzECjrMSNR1gcXhfEfx_ANOYrLFPWRfzl4C8bJ5ZtBu6q52Wlhgi69hYqX1syxtuOpATygZEuqIdVbSEBU7Tri3yZx8xmhwkkqRk186-6IzDc_FzCZ9nMTAdaE-naD4xUimmaY6imf2GQXFM7rHiWdJo1i74l"
+							/>
+							<div class="flex-1">
+								<h3 class="font-bold text-lg text-secondary">
+									الاحتفال السنوي للمتطوعين وتكريمهم
+								</h3>
+								<div
+									class="flex items-center space-x-4 space-x-reverse text-sm text-text-light-secondary mt-1"
+								>
+									<span
+										class="bg-green-100 text-green-800 px-2 py-0.5 rounded-full font-medium"
+										>أخبار عامة</span
+									>
+									<div class="flex items-center">
+										<span class="material-symbols-outlined text-base ml-1"
+											>calendar_today</span
+										>
+										<span>منشور: 10 يونيو 2024</span>
+									</div>
+								</div>
+							</div>
+							<div class="flex items-center space-x-2 space-x-reverse">
+								<button
+									class="text-text-light-secondary hover:text-primary p-2 rounded-full hover:bg-gray-100"
+								>
+									<span class="material-symbols-outlined">edit</span>
+								</button>
+								<button
+									class="text-text-light-secondary hover:text-red-500 p-2 rounded-full hover:bg-gray-100"
+								>
+									<span class="material-symbols-outlined">delete</span>
+								</button>
+							</div>
+						</div>
+					</div>
+				</main>
+			</div>
+		</div>
+	</body>
+</html>
